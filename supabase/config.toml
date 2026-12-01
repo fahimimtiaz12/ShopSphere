@@ -1,0 +1,19 @@
+project_id = "shopsphere"
+[api]
+enabled = true
+port = 54321
+schemas = ["public","graphql_public"]
+[db]
+port = 54322
+major_version = 15
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/auth/callback", "http://localhost:3000/auth/callback?recovery=1"]
+[auth.email]
+enable_confirmations = true
+
+max_frequency = "1s"

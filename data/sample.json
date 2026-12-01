@@ -1,0 +1,349 @@
+{
+  "categories": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "name": "Home & living"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "name": "Tech"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "name": "Accessories"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000004",
+      "name": "Apparel"
+    }
+  ],
+  "products": [
+    {
+      "id": "20000000-0000-4000-8000-000000000001",
+      "slug": "headphones",
+      "name": "AirPods Max",
+      "category_id": "10000000-0000-4000-8000-000000000002",
+      "category": "Tech",
+      "description": "Over-ear headphones with a mesh canopy, soft ear cushions and an aluminium finish.",
+      "price": 44900,
+      "compare_price": 54900,
+      "featured": true,
+      "images": [
+        "/images/headphones.webp",
+        "/images/headphones-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000001",
+          "label": "Silver",
+          "stock": 12
+        }
+      ],
+      "rating": 5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-01T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000002",
+      "slug": "handbag",
+      "name": "Everyday Shoulder Bag",
+      "category_id": "10000000-0000-4000-8000-000000000003",
+      "category": "Accessories",
+      "description": "A structured leather shoulder bag with a curved handle and room for everyday essentials.",
+      "price": 8900,
+      "compare_price": 11000,
+      "featured": true,
+      "images": [
+        "/images/handbag.webp",
+        "/images/handbag-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000002",
+          "label": "Cognac",
+          "stock": 13
+        }
+      ],
+      "rating": 4.5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-02T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000003",
+      "slug": "planter",
+      "name": "Botanical Desk Planter",
+      "category_id": "10000000-0000-4000-8000-000000000001",
+      "category": "Home & living",
+      "description": "A rounded charcoal planter and leafy green plant sized for a desk or sunny shelf.",
+      "price": 3200,
+      "compare_price": null,
+      "featured": true,
+      "images": [
+        "/images/planter.webp",
+        "/images/planter-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000003",
+          "label": "Charcoal",
+          "stock": 14
+        }
+      ],
+      "rating": 4.5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-03T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000004",
+      "slug": "watch",
+      "name": "Classic Leather Watch",
+      "category_id": "10000000-0000-4000-8000-000000000003",
+      "category": "Accessories",
+      "description": "A polished gold-tone case, clean dial and stitched leather strap.",
+      "price": 11900,
+      "compare_price": 14900,
+      "featured": true,
+      "images": [
+        "/images/watch.webp",
+        "/images/watch-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000004",
+          "label": "Brown",
+          "stock": 15
+        }
+      ],
+      "rating": 5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-04T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000005",
+      "slug": "chair",
+      "name": "Studio Swivel Chair",
+      "category_id": "10000000-0000-4000-8000-000000000001",
+      "category": "Home & living",
+      "description": "A sculpted upholstered seat on a swivel base for a compact workspace.",
+      "price": 18900,
+      "compare_price": null,
+      "featured": false,
+      "images": [
+        "/images/chair.webp",
+        "/images/chair-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000005",
+          "label": "Crimson",
+          "stock": 16
+        }
+      ],
+      "rating": 4.5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-05T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000006",
+      "slug": "sunglasses",
+      "name": "Aviator Sunglasses",
+      "category_id": "10000000-0000-4000-8000-000000000003",
+      "category": "Accessories",
+      "description": "Slim metal frames with blue gradient lenses and adjustable nose pads.",
+      "price": 4800,
+      "compare_price": 6000,
+      "featured": false,
+      "images": [
+        "/images/sunglasses.webp",
+        "/images/sunglasses-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000006",
+          "label": "Gold / Blue",
+          "stock": 17
+        }
+      ],
+      "rating": 4.5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-06T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000007",
+      "slug": "speaker",
+      "name": "Echo Plus Speaker",
+      "category_id": "10000000-0000-4000-8000-000000000002",
+      "category": "Tech",
+      "description": "A soft fabric-covered smart speaker with a cylindrical profile.",
+      "price": 9900,
+      "compare_price": null,
+      "featured": false,
+      "images": [
+        "/images/speaker.webp",
+        "/images/speaker-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000007",
+          "label": "Charcoal",
+          "stock": 18
+        }
+      ],
+      "rating": 5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-07T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000008",
+      "slug": "shirt",
+      "name": "Cotton Check Shirt",
+      "category_id": "10000000-0000-4000-8000-000000000004",
+      "category": "Apparel",
+      "description": "A blue and white checked button-down with a classic collar and long sleeves.",
+      "price": 5600,
+      "compare_price": null,
+      "featured": false,
+      "images": [
+        "/images/shirt.webp",
+        "/images/shirt-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000008",
+          "label": "S",
+          "stock": 19
+        },
+        {
+          "id": "30000000-0000-4000-8001-000000000008",
+          "label": "M",
+          "stock": 19
+        },
+        {
+          "id": "30000000-0000-4000-8002-000000000008",
+          "label": "L",
+          "stock": 19
+        },
+        {
+          "id": "30000000-0000-4000-8003-000000000008",
+          "label": "XL",
+          "stock": 19
+        }
+      ],
+      "rating": 4.5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-08T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000009",
+      "slug": "lamp",
+      "name": "Palm Table Lamp",
+      "category_id": "10000000-0000-4000-8000-000000000001",
+      "category": "Home & living",
+      "description": "A warm fabric shade sits above a sculpted palm base.",
+      "price": 7400,
+      "compare_price": 9400,
+      "featured": false,
+      "images": [
+        "/images/lamp.webp",
+        "/images/lamp-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000009",
+          "label": "Amber",
+          "stock": 20
+        }
+      ],
+      "rating": 4.5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-09T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000010",
+      "slug": "cup",
+      "name": "Aluminium Camp Mug",
+      "category_id": "10000000-0000-4000-8000-000000000001",
+      "category": "Home & living",
+      "description": "A lightweight, matte black mug with an easy-grip handle.",
+      "price": 1800,
+      "compare_price": null,
+      "featured": false,
+      "images": [
+        "/images/cup.webp",
+        "/images/cup-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000010",
+          "label": "Black",
+          "stock": 21
+        }
+      ],
+      "rating": 5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-10T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000011",
+      "slug": "side-table",
+      "name": "Cherry Bedside Table",
+      "category_id": "10000000-0000-4000-8000-000000000001",
+      "category": "Home & living",
+      "description": "A compact bedside table with a drawer, open shelf and deep cherry finish.",
+      "price": 14200,
+      "compare_price": null,
+      "featured": false,
+      "images": [
+        "/images/side-table.webp",
+        "/images/side-table-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000011",
+          "label": "Cherry",
+          "stock": 22
+        }
+      ],
+      "rating": 4.5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-11T12:00:00Z"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000012",
+      "slug": "mug-stand",
+      "name": "Countertop Mug Tree",
+      "category_id": "10000000-0000-4000-8000-000000000001",
+      "category": "Home & living",
+      "description": "A slim metal stand with curved hooks to keep favourite mugs within reach.",
+      "price": 2400,
+      "compare_price": null,
+      "featured": false,
+      "images": [
+        "/images/mug-stand.webp",
+        "/images/mug-stand-detail.webp"
+      ],
+      "variants": [
+        {
+          "id": "30000000-0000-4000-8000-000000000012",
+          "label": "Black",
+          "stock": 23
+        }
+      ],
+      "rating": 4.5,
+      "review_count": 2,
+      "sold": 0,
+      "created_at": "2026-11-12T12:00:00Z"
+    }
+  ]
+}

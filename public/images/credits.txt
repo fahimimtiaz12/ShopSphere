@@ -1,0 +1,28 @@
+Seed catalog photography sourced from the DummyJSON demonstration product catalog. These sample products and images can be replaced by store administrators. Product design and brand names belong to their respective owners.
+
+chair.webp — https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp
+chair-detail.webp — https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp
+headphones.webp — https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp
+headphones-detail.webp — https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp
+sunglasses.webp — https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp
+sunglasses-detail.webp — https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/2.webp
+lamp.webp — https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp
+lamp-detail.webp — https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp
+speaker.webp — https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp
+speaker-detail.webp — https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp
+handbag.webp — https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp
+handbag-detail.webp — https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp
+cup.webp — https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp
+cup-detail.webp — https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/2.webp
+planter.webp — https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp
+planter-detail.webp — https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/2.webp
+watch.webp — https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp
+watch-detail.webp — https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp
+shirt.webp — https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp
+shirt-detail.webp — https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/2.webp
+side-table.webp — https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp
+side-table-detail.webp — https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/2.webp
+mug-stand.webp — https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp
+mug-stand-detail.webp — https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/2.webp
+
+Hero photo — Unsplash, https://images.unsplash.com/photo-1555041469-a586c61ea9bc
